@@ -9,7 +9,7 @@ const Home = () => {
             <h1>SafeHire AI</h1>
             <p>Apply Smart. Stay Safe.</p>
         </div>
-       
+       ss
      
     </div>
   )
